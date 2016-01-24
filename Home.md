@@ -2,6 +2,6 @@
 
 ***
 
-Condensed Synopsis: The Insider Trading Liability Calculator facilitates accurate calculations of liability, allowing proper assessment for public/private use.
+Condensed Synopsis: _The Insider Trading Liability Calculator facilitates accurate calculations of liability, allowing proper assessment for public/private use._
 
-Page Summary: 
+Page Summary: _Page Summary will go here_
